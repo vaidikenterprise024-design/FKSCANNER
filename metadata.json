@@ -1,0 +1,8 @@
+
+{
+  "name": "Flipkart Label Scanner Pro",
+  "description": "A high-performance barcode scanner for Flipkart logistics labels, featuring real-time tracking, history management, and seamless Google Sheets integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
